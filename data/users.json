@@ -1,0 +1,62 @@
+[
+  {
+    "id": "user-owner-1",
+    "username": "Dayzale",
+    "passwordHash": "Redzika5",
+    "displayName": "Далер Фахридинов (Создатель)",
+    "role": "owner",
+    "registeredAt": 1700000000000,
+    "lastLogin": 1794067267577,
+    "sessionsCount": 156,
+    "status": "online",
+    "ipOrDevice": "Dayzale Primary Station"
+  },
+  {
+    "id": "user-demo-1",
+    "username": "alex_math",
+    "passwordHash": "user123",
+    "displayName": "Александр Белов (Студент)",
+    "role": "user",
+    "registeredAt": 1793808067578,
+    "lastLogin": 1794060067578,
+    "sessionsCount": 18,
+    "status": "online",
+    "ipOrDevice": "Samsung Galaxy S24"
+  },
+  {
+    "id": "user-demo-2",
+    "username": "alina_school",
+    "passwordHash": "alina2026",
+    "displayName": "Алина Романова (10 класс)",
+    "role": "user",
+    "registeredAt": 1793635267578,
+    "lastLogin": 1793980867578,
+    "sessionsCount": 29,
+    "status": "offline",
+    "ipOrDevice": "Apple iPhone 15 Pro"
+  },
+  {
+    "id": "usr-1794067276479-sm32",
+    "username": "phone_tester",
+    "passwordHash": "password123",
+    "displayName": "Пользователь со смартфона",
+    "role": "user",
+    "registeredAt": 1794067276479,
+    "lastLogin": 1794067276479,
+    "sessionsCount": 1,
+    "status": "online",
+    "ipOrDevice": "Xiaomi Redmi Note 13"
+  },
+  {
+    "id": "phone-visitor-abc1234",
+    "username": "guest_phonevis",
+    "displayName": "Гость (Apple iPhone)",
+    "role": "guest",
+    "registeredAt": 1794202086137,
+    "lastLogin": 1794202086137,
+    "sessionsCount": 1,
+    "status": "online",
+    "ipOrDevice": "Apple iPhone",
+    "isGuest": true
+  }
+]
